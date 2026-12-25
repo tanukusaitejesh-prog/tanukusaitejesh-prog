@@ -27,4 +27,4 @@ B.Tech CSE (AI & ML) at KMIT + BS Data Science at IIT Madras · AI Engineering I
 **Applied AI:** LLM agents · tool calling · RAG · evals · PyTorch · Whisper · YOLO · ONNX
 **Infra:** Docker · Kubernetes · GitHub Actions · AWS · Linux
 
-[Portfolio](https://tejesh-t.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/tanuku-vvs-sai-tejesh-6b4795339/) · [LeetCode](https://leetcode.com/u/HjzfiajRZ4/) · tanukusaitejesh@gmail.com
+[Portfolio](https://tejesh-t.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/tanuku-sai-tejesh-6b4795339/) · [LeetCode](https://leetcode.com/u/HjzfiajRZ4/) · tanukusaitejesh@gmail.com
