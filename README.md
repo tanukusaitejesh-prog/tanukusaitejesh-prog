@@ -12,7 +12,7 @@ B.Tech CSE (AI & ML) at KMIT + BS Data Science at IIT Madras · AI Engineering I
 
 | Project | What it is | Proof |
 |---|---|---|
-| [**keel**](https://github.com/tanukusaitejesh-prog/keel) | Durable runtime for AI agents on PostgreSQL: tool calling, parallel sub-agents, human approval, shared rate limits, replay any turn on another model | 300/300 writes ran exactly once while 70 workers were SIGKILLed · Text-to-SQL 43/46 · research agents 16/16 · 12/12 sandbox escapes blocked in CI |
+| [**keel**](https://github.com/tanukusaitejesh-prog/keel) | Durable runtime for AI agents on PostgreSQL with a NestJS API: tool calling, parallel sub-agents, human approval, shared rate limits, replay any turn on another model | 300/300 writes ran exactly once while 70 workers were SIGKILLed · Text-to-SQL 43/46 · research agents 16/16 · 12/12 sandbox escapes blocked in CI |
 | [**TrueLens**](https://github.com/tanukusaitejesh-prog/TrueLens) | Detects LLM hallucinations from the model's internal transformer states during generation, not just its output text | TransformerLens + PyTorch probes |
 | [**clinical-speech-eval**](https://github.com/tanukusaitejesh-prog/clinical-speech-eval) | Whisper speech-to-text on 57 doctor–patient consultations, local GPU vs hosted API | Drug names missed: 25% → 7% with medication context |
 | [**player-leaderboard-service**](https://github.com/tanukusaitejesh-prog/player-leaderboard-service) | Java / Spring Boot leaderboard: transactional outbox → Kafka → Redis read model | 2,000 req/s under k6 at 6.86 ms p99 · 98% line coverage |
@@ -22,7 +22,7 @@ B.Tech CSE (AI & ML) at KMIT + BS Data Science at IIT Madras · AI Engineering I
 ### Stack
 
 **Languages:** TypeScript · Python · JavaScript · Java · SQL
-**Backend:** Node.js · Fastify · Express · FastAPI · Spring Boot · PostgreSQL · Redis · Kafka · RabbitMQ
+**Backend:** NestJS · Node.js · Fastify · Express · FastAPI · Spring Boot · PostgreSQL · Redis · Kafka · RabbitMQ
 **Frontend:** React · Redux · Vite · Tailwind
 **Applied AI:** LLM agents · tool calling · RAG · evals · PyTorch · Whisper · YOLO · ONNX
 **Infra:** Docker · Kubernetes · GitHub Actions · AWS · Linux
